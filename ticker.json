@@ -1,195 +1,195 @@
 {
   "schema": "tabularium/ayb/v1",
-  "asOf": "2026-12-08T17:15:05.000Z",
+  "asOf": "2026-12-08T18:19:30.000Z",
   "window": {
     "hours": 24,
-    "fromBlock": 67755449,
-    "toBlock": 67798648
+    "fromBlock": 67774775,
+    "toBlock": 67817974
   },
   "definition": "USDC paid on Base to payees listed on Coinbase's x402 Bazaar, in transactions that used an EIP-3009 authorization (the x402 'exact' scheme). Public chain data; payee names from the Bazaar.",
-  "usd": 1683.11,
-  "payments": 10436,
-  "payers": 697,
-  "activeSellers": 150,
+  "usd": 1442.15,
+  "payments": 9906,
+  "payers": 714,
+  "activeSellers": 135,
   "listedSellers": 2190,
   "biggest": {
-    "usd": 488.92,
+    "usd": 217.36,
     "seller": "Bitrefill"
   },
   "perHourUsd": [
-    8.73,
-    176.08,
-    16.28,
-    42.42,
-    22.73,
-    16.84,
-    556.37,
-    15.87,
-    38.13,
-    28.38,
-    10.29,
-    51.82,
-    14.66,
-    19.34,
-    12.41,
-    21.63,
-    158.7,
-    11.94,
-    9.32,
-    35.96,
-    18.89,
-    341.77,
-    44.7,
-    9.85
+    30.38,
+    35.45,
+    18.58,
+    14.3,
+    21.93,
+    157.41,
+    12.63,
+    7.48,
+    36.53,
+    16.8,
+    342.09,
+    47.71,
+    7.68,
+    13.98,
+    23.55,
+    133.77,
+    17.32,
+    7.79,
+    24.83,
+    11.46,
+    387.34,
+    38.41,
+    16.68,
+    18.03
   ],
   "top": [
     {
       "seller": "Bitrefill",
       "host": "api.bitrefill.com",
-      "usd": 1202.87,
-      "payments": 15
-    },
-    {
-      "seller": "x402.dtelecom.org",
-      "host": "x402.dtelecom.org",
-      "usd": 150.6,
-      "payments": 67
+      "usd": 967.17,
+      "payments": 16
     },
     {
       "seller": "Cleave Protocol",
       "host": "api.cleave.fi",
-      "usd": 127.52,
-      "payments": 6
+      "usd": 150.6,
+      "payments": 11
+    },
+    {
+      "seller": "x402.dtelecom.org",
+      "host": "x402.dtelecom.org",
+      "usd": 137.1,
+      "payments": 71
     },
     {
       "seller": "AX1 Console",
       "host": "ax1-new.vercel.app",
-      "usd": 104.78,
-      "payments": 5803
+      "usd": 94.27,
+      "payments": 5252
     },
     {
       "seller": "OneShot",
       "host": "win.oneshotagent.com",
-      "usd": 28.78,
-      "payments": 950
+      "usd": 34.18,
+      "payments": 1242
     },
     {
       "seller": "Clash of Coins Game Shop",
       "host": "x402.clashofcoins.com",
-      "usd": 13.24,
-      "payments": 740
+      "usd": 13.45,
+      "payments": 699
     },
     {
-      "seller": "Apify",
-      "host": "agi.apify.com",
-      "usd": 7,
-      "payments": 2
-    },
-    {
-      "seller": "Losbeto Market Intelligence",
-      "host": "api.losbeto.xyz",
-      "usd": 6.48,
-      "payments": 105
+      "seller": "StableEnrich",
+      "host": "stableenrich.dev",
+      "usd": 10.56,
+      "payments": 244
     },
     {
       "seller": "keyring-agent.blockchhub.link",
       "host": "keyring-agent.blockchhub.link",
-      "usd": 5.4,
-      "payments": 108
+      "usd": 5.55,
+      "payments": 111
     },
     {
-      "seller": "Rengi Forge",
-      "host": "rengi.dev",
-      "usd": 4.31,
-      "payments": 13
+      "seller": "Nero Labs Agent Tools",
+      "host": "x402-agent-tools.nerolabs.workers.dev",
+      "usd": 3.2,
+      "payments": 32
+    },
+    {
+      "seller": "Exa",
+      "host": "api.exa.ai",
+      "usd": 2.12,
+      "payments": 306
     }
   ],
   "demand": [
     {
       "seller": "AX1 Console",
-      "usd": 104.78,
-      "payments": 5803,
-      "wallets": 415,
-      "cameBack": 410,
-      "topWalletShare": 0.08
+      "usd": 94.27,
+      "payments": 5252,
+      "wallets": 412,
+      "cameBack": 409,
+      "topWalletShare": 0.087
     },
     {
       "seller": "Clash of Coins Game Shop",
-      "usd": 13.24,
-      "payments": 740,
-      "wallets": 274,
-      "cameBack": 262,
-      "topWalletShare": 0.111
-    },
-    {
-      "seller": "x402.dtelecom.org",
-      "usd": 150.6,
-      "payments": 67,
-      "wallets": 17,
-      "cameBack": 14,
-      "topWalletShare": 0.149
-    },
-    {
-      "seller": "StableEnrich",
-      "usd": 2.68,
-      "payments": 124,
-      "wallets": 13,
-      "cameBack": 12,
-      "topWalletShare": 0.25
-    },
-    {
-      "seller": "BlockRun.AI",
-      "usd": 0.52,
-      "payments": 116,
-      "wallets": 8,
-      "cameBack": 8,
-      "topWalletShare": 0.517
+      "usd": 13.45,
+      "payments": 699,
+      "wallets": 273,
+      "cameBack": 266,
+      "topWalletShare": 0.04
     },
     {
       "seller": "Pocket Network",
-      "usd": 0.15,
-      "payments": 29,
-      "wallets": 7,
-      "cameBack": 5,
-      "topWalletShare": 0.31
+      "usd": 0.76,
+      "payments": 148,
+      "wallets": 35,
+      "cameBack": 31,
+      "topWalletShare": 0.088
     },
     {
-      "seller": "Twitter & X Tweet Lookup API",
-      "usd": 0.18,
-      "payments": 59,
-      "wallets": 4,
-      "cameBack": 4,
-      "topWalletShare": 0.847
+      "seller": "x402.dtelecom.org",
+      "usd": 137.1,
+      "payments": 71,
+      "wallets": 16,
+      "cameBack": 12,
+      "topWalletShare": 0.155
     },
     {
-      "seller": "Nansen",
-      "usd": 0.82,
-      "payments": 38,
-      "wallets": 4,
-      "cameBack": 3,
-      "topWalletShare": 0.605
+      "seller": "StableEnrich",
+      "usd": 10.56,
+      "payments": 244,
+      "wallets": 10,
+      "cameBack": 10,
+      "topWalletShare": 0.361
     },
     {
-      "seller": "Agents Trust",
-      "usd": 0.58,
-      "payments": 60,
-      "wallets": 3,
-      "cameBack": 3,
-      "topWalletShare": 0.933
+      "seller": "BlockRun.AI",
+      "usd": 1.74,
+      "payments": 121,
+      "wallets": 10,
+      "cameBack": 8,
+      "topWalletShare": 0.62
     },
     {
       "seller": "Exa",
-      "usd": 1.69,
-      "payments": 243,
-      "wallets": 2,
-      "cameBack": 2,
-      "topWalletShare": 0.992
+      "usd": 2.12,
+      "payments": 306,
+      "wallets": 6,
+      "cameBack": 3,
+      "topWalletShare": 0.977
+    },
+    {
+      "seller": "Twitter & X Tweet Lookup API",
+      "usd": 1.21,
+      "payments": 404,
+      "wallets": 3,
+      "cameBack": 3,
+      "topWalletShare": 0.963
+    },
+    {
+      "seller": "x402.openwebninja.com",
+      "usd": 0.97,
+      "payments": 203,
+      "wallets": 3,
+      "cameBack": 3,
+      "topWalletShare": 0.897
+    },
+    {
+      "seller": "Agents Trust",
+      "usd": 0.07,
+      "payments": 9,
+      "wallets": 4,
+      "cameBack": 3,
+      "topWalletShare": 0.444
     }
   ],
   "wallets": {
-    "wallets": 697,
-    "paidOnce": 173,
-    "top10Share": 0.35
+    "wallets": 714,
+    "paidOnce": 177,
+    "top10Share": 0.355
   },
-  "tookMs": 57359
+  "tookMs": 40156
 }
