@@ -1,65 +1,65 @@
 {
   "schema": "tabularium/ayb/v1",
-  "asOf": "2026-12-10T19:17:02.000Z",
+  "asOf": "2026-12-10T20:17:28.000Z",
   "window": {
     "hours": 24,
-    "fromBlock": 68656035,
-    "toBlock": 68699234
+    "fromBlock": 68674166,
+    "toBlock": 68717365
   },
   "definition": "USDC paid on Base to payees listed on Coinbase's x402 Bazaar, in transactions that used an EIP-3009 authorization (the x402 'exact' scheme). Public chain data; payee names from the Bazaar.",
-  "usd": 4039.8,
-  "payments": 10079,
-  "payers": 807,
-  "activeSellers": 139,
+  "usd": 3398.69,
+  "payments": 9347,
+  "payers": 826,
+  "activeSellers": 133,
   "listedSellers": 2226,
   "biggest": {
-    "usd": 591.09,
+    "usd": 550.33,
     "seller": "Bitrefill"
   },
   "perHourUsd": [
-    37.59,
-    1262.65,
-    11.54,
-    12.57,
-    19.47,
-    16.06,
-    47.06,
-    18.95,
-    15.47,
-    59.63,
-    16.08,
-    542.58,
-    41.2,
-    14.98,
-    28.69,
-    10.3,
-    564.26,
-    6.82,
-    112.39,
-    6.64,
-    12.47,
-    1139.28,
-    35.25,
-    7.87
+    16.55,
+    543.08,
+    41.25,
+    13.73,
+    29.25,
+    10.57,
+    563.21,
+    7.12,
+    112.21,
+    6.79,
+    12.48,
+    1161.74,
+    12.41,
+    8.94,
+    13.52,
+    27.23,
+    232.59,
+    6.48,
+    21.56,
+    11.16,
+    6.18,
+    506.74,
+    6.9,
+    27.03
   ],
   "top": [
     {
       "seller": "Bitrefill",
       "host": "api.bitrefill.com",
-      "usd": 3417.81,
-      "payments": 31
+      "usd": 2889.49,
+      "payments": 29
     },
     {
       "seller": "Cleave Protocol",
       "host": "api.cleave.fi",
-      "usd": 185.95,
-      "payments": 15
+      "usd": 129.87,
+      "payments": 11
     },
     {
       "seller": "x402.dtelecom.org",
       "host": "x402.dtelecom.org",
-      "usd": 147.6,
-      "payments": 67
+      "usd": 127.1,
+      "payments": 62
     },
     {
       "seller": "Laso Finance",
@@ -70,104 +70,104 @@
     {
       "seller": "AX1 Console",
       "host": "ax1-new.vercel.app",
-      "usd": 87.28,
-      "payments": 4928
+      "usd": 73.04,
+      "payments": 4176
     },
     {
       "seller": "OneShot",
       "host": "win.oneshotagent.com",
-      "usd": 36.31,
-      "payments": 1102
+      "usd": 27.02,
+      "payments": 1002
     },
     {
       "seller": "Clash of Coins Game Shop",
       "host": "x402.clashofcoins.com",
-      "usd": 13.34,
-      "payments": 1142
-    },
-    {
-      "seller": "StableEnrich",
-      "host": "stableenrich.dev",
-      "usd": 9.46,
-      "payments": 318
+      "usd": 12.93,
+      "payments": 977
     },
     {
       "seller": "keyring-agent.blockchhub.link",
       "host": "keyring-agent.blockchhub.link",
-      "usd": 7,
-      "payments": 140
+      "usd": 8.45,
+      "payments": 169
     },
     {
       "seller": "Corliss Vault",
       "host": "grizz.taild02171.ts.net",
       "usd": 6.66,
       "payments": 18
+    },
+    {
+      "seller": "StableEnrich",
+      "host": "stableenrich.dev",
+      "usd": 2.11,
+      "payments": 201
     }
   ],
   "demand": [
     {
       "seller": "AX1 Console",
-      "usd": 87.28,
-      "payments": 4928,
-      "wallets": 295,
-      "cameBack": 293,
-      "topWalletShare": 0.161
+      "usd": 73.04,
+      "payments": 4176,
+      "wallets": 293,
+      "cameBack": 281,
+      "topWalletShare": 0.208
     },
     {
       "seller": "Clash of Coins Game Shop",
-      "usd": 13.34,
-      "payments": 1142,
+      "usd": 12.93,
+      "payments": 977,
       "wallets": 260,
-      "cameBack": 259,
-      "topWalletShare": 0.438
+      "cameBack": 248,
+      "topWalletShare": 0.356
     },
     {
       "seller": "MrScraper",
-      "usd": 0.75,
-      "payments": 746,
+      "usd": 1.19,
+      "payments": 1190,
       "wallets": 150,
-      "cameBack": 144,
-      "topWalletShare": 0.016
+      "cameBack": 150,
+      "topWalletShare": 0.013
     },
     {
       "seller": "Pocket Network",
-      "usd": 2.09,
-      "payments": 419,
-      "wallets": 39,
+      "usd": 2.01,
+      "payments": 403,
+      "wallets": 38,
       "cameBack": 38,
-      "topWalletShare": 0.074
+      "topWalletShare": 0.079
     },
     {
       "seller": "x402.dtelecom.org",
-      "usd": 147.6,
-      "payments": 67,
-      "wallets": 17,
+      "usd": 127.1,
+      "payments": 62,
+      "wallets": 15,
       "cameBack": 12,
-      "topWalletShare": 0.179
+      "topWalletShare": 0.177
     },
     {
       "seller": "BlockRun.AI",
-      "usd": 0.77,
-      "payments": 198,
-      "wallets": 13,
-      "cameBack": 9,
-      "topWalletShare": 0.439
+      "usd": 2.03,
+      "payments": 197,
+      "wallets": 14,
+      "cameBack": 11,
+      "topWalletShare": 0.401
     },
     {
       "seller": "StableEnrich",
-      "usd": 9.46,
-      "payments": 318,
-      "wallets": 6,
+      "usd": 2.11,
+      "payments": 201,
+      "wallets": 7,
       "cameBack": 6,
-      "topWalletShare": 0.692
+      "topWalletShare": 0.881
     },
     {
       "seller": "api.loyalspark.online",
-      "usd": 0.11,
-      "payments": 23,
-      "wallets": 17,
-      "cameBack": 5,
-      "topWalletShare": 0.13
+      "usd": 0.14,
+      "payments": 27,
+      "wallets": 19,
+      "cameBack": 6,
+      "topWalletShare": 0.111
     },
     {
       "seller": "api.onesource.io",
@@ -178,18 +178,18 @@
       "topWalletShare": 0.826
     },
     {
-      "seller": "vAPI x402 decoder",
-      "usd": 5.8,
-      "payments": 7,
-      "wallets": 3,
-      "cameBack": 2,
-      "topWalletShare": 0.571
+      "seller": "LI.FI via vAPI",
+      "usd": 0.15,
+      "payments": 154,
+      "wallets": 7,
+      "cameBack": 3,
+      "topWalletShare": 0.838
     }
   ],
   "wallets": {
-    "wallets": 807,
-    "paidOnce": 240,
-    "top10Share": 0.377
+    "wallets": 826,
+    "paidOnce": 255,
+    "top10Share": 0.373
   },
-  "tookMs": 18730
+  "tookMs": 27333
 }
