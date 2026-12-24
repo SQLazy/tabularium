@@ -1,71 +1,65 @@
 {
   "schema": "tabularium/ayb/v1",
-  "asOf": "2026-12-24T01:15:55.000Z",
+  "asOf": "2026-12-24T02:21:43.000Z",
   "window": {
     "hours": 24,
-    "fromBlock": 74379702,
-    "toBlock": 74422901
+    "fromBlock": 74399441,
+    "toBlock": 74442640
   },
   "definition": "USDC paid on Base to payees listed on Coinbase's x402 Bazaar, in transactions that used an EIP-3009 authorization (the x402 'exact' scheme). Public chain data; payee names from the Bazaar.",
-  "usd": 9182.52,
-  "payments": 10657,
-  "payers": 669,
-  "activeSellers": 141,
-  "listedSellers": 2303,
+  "usd": 18438.02,
+  "payments": 10221,
+  "payers": 729,
+  "activeSellers": 153,
+  "listedSellers": 2298,
   "biggest": {
-    "usd": 4964.61,
+    "usd": 10000.2,
     "seller": "Cleave Protocol"
   },
   "perHourUsd": [
-    14.57,
-    279.24,
-    7.8,
-    15.92,
-    3.29,
-    34.21,
-    850.38,
-    6.26,
-    31.07,
-    5.12,
-    3.65,
-    10.43,
-    47.81,
-    14.2,
-    19.23,
-    503.22,
-    4977.12,
+    10.37,
+    47.83,
+    14.26,
+    19.25,
+    503.15,
+    4977.13,
     8.8,
-    12.67,
-    23.63,
-    5.5,
-    2297.32,
-    8.68,
-    2.37
+    12.74,
+    23.65,
+    5.45,
+    2296.28,
+    8.65,
+    2.45,
+    22.68,
+    2.69,
+    34.57,
+    33.53,
+    11.8,
+    8.35,
+    18.9,
+    263.42,
+    2.89,
+    10006.01,
+    103.16
   ],
   "top": [
     {
       "seller": "Cleave Protocol",
       "host": "api.cleave.fi",
-      "usd": 5474.13,
-      "payments": 4
+      "usd": 15575.33,
+      "payments": 7
     },
     {
       "seller": "Bitrefill",
       "host": "api.bitrefill.com",
-      "usd": 3394.43,
+      "usd": 2580.73,
       "payments": 14
     },
     {
       "seller": "x402.dtelecom.org",
       "host": "x402.dtelecom.org",
-      "usd": 113.3,
-      "payments": 55
-    },
-    {
-      "seller": "Clash of Coins Game Shop",
-      "host": "x402.clashofcoins.com",
-      "usd": 70.47,
-      "payments": 288
+      "usd": 99,
+      "payments": 48
     },
     {
       "seller": "X Pay",
@@ -74,92 +68,106 @@
       "payments": 2428
     },
     {
+      "seller": "Clash of Coins Game Shop",
+      "host": "x402.clashofcoins.com",
+      "usd": 43.43,
+      "payments": 285
+    },
+    {
       "seller": "AX1 Console",
       "host": "console.ax1.vc",
-      "usd": 29.2,
-      "payments": 1683
+      "usd": 30.68,
+      "payments": 1755
+    },
+    {
+      "seller": "vAPI EVM encoder",
+      "host": "api.vapinetwork.ai",
+      "usd": 6.78,
+      "payments": 30
     },
     {
       "seller": "OneShot",
       "host": "win.oneshotagent.com",
-      "usd": 9.85,
-      "payments": 829
-    },
-    {
-      "seller": "Ukiyo Compute",
-      "host": "pay.u-kiyo.ai",
-      "usd": 5.23,
-      "payments": 2
+      "usd": 5.84,
+      "payments": 570
     },
     {
       "seller": "keyring-agent.blockchhub.link",
       "host": "keyring-agent.blockchhub.link",
-      "usd": 3.75,
-      "payments": 75
+      "usd": 5.45,
+      "payments": 109
     },
     {
-      "seller": "AgentValCon",
-      "host": "agentconcierge.biz",
-      "usd": 2,
-      "payments": 187
+      "seller": "Apify",
+      "host": "agi.apify.com",
+      "usd": 5,
+      "payments": 3
     }
   ],
   "demand": [
     {
       "seller": "MrScraper",
-      "usd": 0.91,
-      "payments": 909,
+      "usd": 1,
+      "payments": 999,
       "wallets": 150,
-      "cameBack": 148,
-      "topWalletShare": 0.014
+      "cameBack": 149,
+      "topWalletShare": 0.013
     },
     {
       "seller": "AX1 Console",
-      "usd": 29.2,
-      "payments": 1683,
-      "wallets": 138,
-      "cameBack": 134,
-      "topWalletShare": 0.093
+      "usd": 30.68,
+      "payments": 1755,
+      "wallets": 136,
+      "cameBack": 133,
+      "topWalletShare": 0.08
     },
     {
       "seller": "Clash of Coins Game Shop",
-      "usd": 70.47,
-      "payments": 288,
-      "wallets": 130,
-      "cameBack": 124,
-      "topWalletShare": 0.01
+      "usd": 43.43,
+      "payments": 285,
+      "wallets": 127,
+      "cameBack": 122,
+      "topWalletShare": 0.011
     },
     {
       "seller": "Pocket Network",
-      "usd": 1.93,
-      "payments": 386,
+      "usd": 2.06,
+      "payments": 413,
       "wallets": 36,
       "cameBack": 35,
-      "topWalletShare": 0.075
-    },
-    {
-      "seller": "x402.dtelecom.org",
-      "usd": 113.3,
-      "payments": 55,
-      "wallets": 13,
-      "cameBack": 11,
-      "topWalletShare": 0.327
+      "topWalletShare": 0.082
     },
     {
       "seller": "LI.FI via vAPI",
-      "usd": 1,
-      "payments": 998,
-      "wallets": 38,
-      "cameBack": 11,
-      "topWalletShare": 0.39
+      "usd": 0.7,
+      "payments": 701,
+      "wallets": 45,
+      "cameBack": 12,
+      "topWalletShare": 0.214
     },
     {
       "seller": "claw402.ai",
-      "usd": 0.95,
-      "payments": 477,
-      "wallets": 11,
-      "cameBack": 11,
+      "usd": 0.86,
+      "payments": 429,
+      "wallets": 10,
+      "cameBack": 10,
       "topWalletShare": 0.881
+    },
+    {
+      "seller": "x402.dtelecom.org",
+      "usd": 99,
+      "payments": 48,
+      "wallets": 11,
+      "cameBack": 8,
+      "topWalletShare": 0.313
+    },
+    {
+      "seller": "vAPI EVM encoder",
+      "usd": 6.78,
+      "payments": 30,
+      "wallets": 16,
+      "cameBack": 7,
+      "topWalletShare": 0.267
     },
     {
       "seller": "Glassnode",
@@ -171,25 +179,17 @@
     },
     {
       "seller": "BlockRun.AI",
-      "usd": 0.4,
-      "payments": 134,
-      "wallets": 9,
+      "usd": 0.22,
+      "payments": 80,
+      "wallets": 11,
       "cameBack": 6,
-      "topWalletShare": 0.373
-    },
-    {
-      "seller": "OptimAI Search",
-      "usd": 0.04,
-      "payments": 38,
-      "wallets": 6,
-      "cameBack": 6,
-      "topWalletShare": 0.184
+      "topWalletShare": 0.412
     }
   ],
   "wallets": {
-    "wallets": 669,
-    "paidOnce": 212,
-    "top10Share": 0.518
+    "wallets": 729,
+    "paidOnce": 274,
+    "top10Share": 0.498
   },
-  "tookMs": 27234
+  "tookMs": 180930
 }
