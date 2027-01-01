@@ -1,52 +1,52 @@
 {
   "schema": "tabularium/ayb/v1",
-  "asOf": "2027-01-01T05:15:42.000Z",
+  "asOf": "2027-01-01T06:24:04.000Z",
   "window": {
     "hours": 24,
-    "fromBlock": 77907636,
-    "toBlock": 77950835
+    "fromBlock": 77928146,
+    "toBlock": 77971345
   },
   "definition": "USDC paid on Base to payees listed on Coinbase's x402 Bazaar, in transactions that used an EIP-3009 authorization (the x402 'exact' scheme). Public chain data; payee names from the Bazaar.",
-  "usd": 2038.25,
-  "payments": 11216,
-  "payers": 479,
-  "activeSellers": 274,
+  "usd": 1918.12,
+  "payments": 10833,
+  "payers": 468,
+  "activeSellers": 237,
   "listedSellers": 2272,
   "biggest": {
     "usd": 468.81,
     "seller": "Bitrefill"
   },
   "perHourUsd": [
-    15.44,
-    7.35,
-    8.95,
-    31.2,
-    26.93,
-    5.27,
-    336.49,
-    2.64,
-    4.71,
-    22.44,
-    32.41,
-    878.38,
-    7.93,
-    3.02,
-    1.03,
-    4.57,
-    158.42,
-    5.78,
-    4.42,
-    14.5,
-    14.76,
-    416.7,
-    17.21,
-    17.68
+    871.67,
+    7.73,
+    1.48,
+    3.66,
+    25.78,
+    134.83,
+    5.75,
+    14.24,
+    4.77,
+    16.02,
+    429.88,
+    11.78,
+    8.32,
+    1.93,
+    30.96,
+    214.58,
+    31.81,
+    4.09,
+    5.92,
+    24.29,
+    8.68,
+    38.4,
+    14.01,
+    7.56
   ],
   "top": [
     {
       "seller": "Bitrefill",
       "host": "api.bitrefill.com",
-      "usd": 1645.83,
+      "usd": 1537.4,
       "payments": 15
     },
     {
@@ -58,138 +58,138 @@
     {
       "seller": "x402.dtelecom.org",
       "host": "x402.dtelecom.org",
-      "usd": 100,
-      "payments": 38
+      "usd": 104.5,
+      "payments": 37
     },
     {
       "seller": "WITAN",
       "host": "witan.markets",
-      "usd": 63.58,
+      "usd": 53.94,
       "payments": 7
     },
     {
       "seller": "Laso Finance",
       "host": "laso.finance",
       "usd": 51.36,
-      "payments": 2
-    },
-    {
-      "seller": "Clash of Coins Game Shop",
-      "host": "x402.clashofcoins.com",
-      "usd": 17.25,
-      "payments": 284
+      "payments": 1
     },
     {
       "seller": "mainnet-x402-api.karpak.xyz",
       "host": "mainnet-x402-api.karpak.xyz",
-      "usd": 10.66,
-      "payments": 39
-    },
-    {
-      "seller": "Strale",
-      "host": "api.strale.io",
-      "usd": 5.45,
-      "payments": 251
+      "usd": 12.12,
+      "payments": 53
     },
     {
       "seller": "keyring-agent.blockchhub.link",
       "host": "keyring-agent.blockchhub.link",
-      "usd": 5.4,
-      "payments": 108
+      "usd": 5.55,
+      "payments": 111
     },
     {
       "seller": "StableEnrich",
       "host": "stableenrich.dev",
-      "usd": 4.06,
-      "payments": 285
+      "usd": 5.51,
+      "payments": 314
+    },
+    {
+      "seller": "Clash of Coins Game Shop",
+      "host": "x402.clashofcoins.com",
+      "usd": 5.4,
+      "payments": 271
+    },
+    {
+      "seller": "Strale",
+      "host": "api.strale.io",
+      "usd": 4.78,
+      "payments": 220
     }
   ],
   "demand": [
     {
       "seller": "Clash of Coins Game Shop",
-      "usd": 17.25,
-      "payments": 284,
-      "wallets": 118,
-      "cameBack": 112,
+      "usd": 5.4,
+      "payments": 271,
+      "wallets": 112,
+      "cameBack": 111,
       "topWalletShare": 0.011
     },
     {
       "seller": "AX1 Console",
-      "usd": 2.78,
-      "payments": 278,
-      "wallets": 112,
-      "cameBack": 112,
+      "usd": 2.7,
+      "payments": 270,
+      "wallets": 111,
+      "cameBack": 111,
       "topWalletShare": 0.011
     },
     {
       "seller": "Pocket Network",
-      "usd": 1.83,
-      "payments": 367,
-      "wallets": 33,
-      "cameBack": 30,
-      "topWalletShare": 0.076
+      "usd": 1.96,
+      "payments": 392,
+      "wallets": 38,
+      "cameBack": 32,
+      "topWalletShare": 0.074
     },
     {
       "seller": "claw402.ai",
-      "usd": 3.79,
-      "payments": 1856,
+      "usd": 3.59,
+      "payments": 1749,
       "wallets": 15,
       "cameBack": 15,
-      "topWalletShare": 0.337
-    },
-    {
-      "seller": "Glassnode",
-      "usd": 1.31,
-      "payments": 27,
-      "wallets": 11,
-      "cameBack": 9,
-      "topWalletShare": 0.222
-    },
-    {
-      "seller": "x402.dtelecom.org",
-      "usd": 100,
-      "payments": 38,
-      "wallets": 11,
-      "cameBack": 8,
-      "topWalletShare": 0.263
+      "topWalletShare": 0.34
     },
     {
       "seller": "BlockRun.AI",
+      "usd": 0.96,
+      "payments": 67,
+      "wallets": 16,
+      "cameBack": 11,
+      "topWalletShare": 0.299
+    },
+    {
+      "seller": "x402.dtelecom.org",
+      "usd": 104.5,
+      "payments": 37,
+      "wallets": 13,
+      "cameBack": 7,
+      "topWalletShare": 0.243
+    },
+    {
+      "seller": "Glassnode",
       "usd": 0.85,
-      "payments": 59,
-      "wallets": 11,
-      "cameBack": 8,
-      "topWalletShare": 0.288
+      "payments": 17,
+      "wallets": 8,
+      "cameBack": 5,
+      "topWalletShare": 0.235
     },
     {
       "seller": "StableEnrich",
-      "usd": 4.06,
-      "payments": 285,
-      "wallets": 5,
-      "cameBack": 5,
-      "topWalletShare": 0.835
-    },
-    {
-      "seller": "LI.FI via vAPI",
-      "usd": 0.61,
-      "payments": 607,
-      "wallets": 14,
+      "usd": 5.51,
+      "payments": 314,
+      "wallets": 7,
       "cameBack": 4,
-      "topWalletShare": 0.702
+      "topWalletShare": 0.885
     },
     {
-      "seller": "X Pay",
-      "usd": 108.54,
-      "payments": 5716,
+      "seller": "Nansen",
+      "usd": 0.33,
+      "payments": 17,
+      "wallets": 6,
+      "cameBack": 4,
+      "topWalletShare": 0.471
+    },
+    {
+      "seller": "Oblique Markets",
+      "usd": 0.17,
+      "payments": 10,
       "wallets": 5,
-      "cameBack": 3,
-      "topWalletShare": 0.499
+      "cameBack": 4,
+      "topWalletShare": 0.3
     }
   ],
   "wallets": {
-    "wallets": 479,
-    "paidOnce": 221,
-    "top10Share": 0.777
+    "wallets": 468,
+    "paidOnce": 219,
+    "top10Share": 0.799
   },
-  "tookMs": 24539
+  "tookMs": 15755
 }
